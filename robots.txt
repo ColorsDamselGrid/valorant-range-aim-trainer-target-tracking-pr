@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://colorsdamselgrid.github.io/valorant-range-aim-trainer-target-tracking-pr/sitemap.xml
